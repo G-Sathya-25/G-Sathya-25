@@ -18,7 +18,7 @@
 ```yaml
 name: Gollapalli Sathyam
 focus: public experiments
-languages: []
+languages: [html,css,javascript,react,python,django]
 repositories: 1
 ```
 
