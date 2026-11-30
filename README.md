@@ -7,7 +7,7 @@
 <p><b>Computer Science Student · Python & Django Developer · Problem Solver</b></p>
 
 <p>
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID"><img src="www.linkedin.com/in/sathyam-gollapalli-9b8138453" /></a>
   <a href="mailto:gollapalli.sathya.25@gmail.com"><img src="https://img.shields.io/badge/Email-Hire%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://YOUR-PORTFOLIO-LINK"><img src="https://img.shields.io/badge/Portfolio-Visit-2C9CFF?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
   <a href="https://YOUR-RESUME-LINK"><img src="https://img.shields.io/badge/Resume-Download-success?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" /></a>
