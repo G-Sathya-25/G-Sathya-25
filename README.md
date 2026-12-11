@@ -201,7 +201,7 @@ status: Open to internships and fresher opportunities
 - Created an accessible Bible-reading interface.
 
 <p>
-📂 <a href="YOUR-DAILY-MANNA-REPOSITORY-LINK"><b>Source Code</b></a>
+📂 <a [href="YOUR-DAILY-MANNA-REPOSITORY-LINK](https://github.com/G-Sathya-25/Daily-Manna-Bible-Web-App.git)"><b>Source Code</b></a>
 &nbsp; | &nbsp;
 🌐 <a href="YOUR-DAILY-MANNA-DEMO-LINK"><b>Live Demo</b></a>
 </p>
