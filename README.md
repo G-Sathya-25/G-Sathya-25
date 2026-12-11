@@ -174,7 +174,7 @@ status: Open to internships and fresher opportunities
 - F1 Score: 93.70%
 
 <p>
-📂 <a href="YOUR-VIGIL-REPOSITORY-LINK"><b>Source Code</b></a>
+📂 <a href="[YOUR-VIGIL-REPOSITORY-LINK](https://github.com/G-Sathya-25/VIGIL-v2-AI-Video-Forensics.git)"><b>Source Code</b></a>
 &nbsp; | &nbsp;
 📄 <a href="assets/VIGIL_Forensic_Report_1.pdf"><b>Project Report</b></a>
 </p>
