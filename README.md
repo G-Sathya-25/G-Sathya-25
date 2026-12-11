@@ -28,7 +28,7 @@ I'm a Computer Science Engineering student at Bapatla Engineering College (2023�
 
 My technical interests include Python programming, web development, Artificial Intelligence, and Computer Vision. I have worked with technologies such as Django, Flask, PyTorch, and OpenCV while developing academic and personal projects.
 
-I'm currently looking for opportunities to improve my technical skills, gain practical experience, and contribute to real-world software development projects.
+I'm looking for opportunities to improve my technical skills, gain practical experience, and contribute to real-world software development projects.
 
 <details open>
 <summary><b>profile.manifest</b></summary>
@@ -53,7 +53,7 @@ status: Open to internships and fresher opportunities
 ## Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,py,js,django,flask,html,css,mysql,sqlite,git,github,postman,vscode&perline=7" />
+  <img src="https://skillicons.dev/icons?i=c,py,js,django,flask,html,css,pytorch,opencv,mysql,sqlite,git,github,postman,vscode&perline=8" />
 </p>
 
 | Area | Skills |
@@ -68,58 +68,80 @@ status: Open to internships and fresher opportunities
 
 ## Featured Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<div align="center">
 
-### 🔍 VIGIL v2 – Video Forensics System
-`Python` `PyTorch` `Flask` `OpenCV` `SQLite`
+  <h3>🔍 VIGIL v2 – AI Video Forensics System</h3>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white" />
+  <img src="https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white" />
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white" />
 
-An AI-based video forensics system designed to detect fake videos, classify compression levels, and identify possible forgery timelines.
+</div>
 
-- Developed a deep learning model using EfficientNet-B0 to identify real and fake videos.
-- Used MTCNN for face detection and Grad-CAM to highlight suspicious facial regions.
-- Implemented DCT-based compression analysis and forgery timeline detection.
-- Built a Flask web application with user authentication and PDF report generation.
+An AI-based video forensics system designed to assess video authenticity, identify suspicious facial regions, analyze compression, and estimate possible forgery timelines.
 
-[📂 Code](YOUR-VIGIL-REPOSITORY-LINK)
+- Developed a deep learning pipeline using EfficientNet-B0 to classify videos as real or fake.
+- Used MTCNN for face detection and Grad-CAM to visualize the regions influencing the model's prediction.
+- Implemented DCT-based compression analysis and temporal forgery-segment assessment.
+- Built a Flask application with user authentication and PDF forensic report generation.
+- Generated frame-level evidence, model attribution views, evaluation metrics, and a forgery timeline in the report.
 
-</td>
-<td width="50%" valign="top">
+**Reported evaluation:** 92.84% held-out test accuracy and 93.70% F1 score. These are test-set metrics; an individual video's prediction confidence is a separate measure.
 
-### 📖 Daily Manna – Interactive Bible Web App
-`HTML` `CSS` `JavaScript`
+📂 [Source Code](YOUR-VIGIL-REPOSITORY-LINK) · 📄 [Sample Forensic Report](assets/VIGIL_Forensic_Report_1.pdf)
 
-An interactive Bible web application that provides daily Bible verses and spiritual content.
+---
 
-- Designed a user-friendly interface for displaying daily Bible verses.
-- Developed interactive features to make Bible reading simple and engaging.
-- Created a responsive layout for different devices.
+<div align="center">
 
-[📂 Code](YOUR-DAILY-MANNA-REPOSITORY-LINK) · [🌐 Live Demo](YOUR-DAILY-MANNA-DEMO-LINK)
+  <h3>📖 Daily Manna – Interactive Bible Web App</h3>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" />
 
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
+</div>
 
-### 🌍 Tourist Places Web Application
-`HTML` `CSS` `JavaScript`
+An interactive Bible web application created to make Bible reading and access to spiritual resources simple and engaging.
 
-A web application showcasing popular tourist destinations and useful travel information.
+- Designed a welcoming homepage with clear navigation.
+- Organized Bible books into Old Testament and New Testament sections.
+- Added a Bible search interface to help users find content.
+- Included sections for About Daily Manna, Bible Study Resources, and Donate.
+- Built a visual Bible-reading layout with an accessible book-navigation panel.
 
-- Developed pages to display tourist places with images and location details.
-- Designed interactive sections to help users explore different destinations.
-- Created a responsive interface for a better browsing experience.
+📂 [Source Code](YOUR-DAILY-MANNA-REPOSITORY-LINK) · 🌐 [Live Demo](YOUR-DAILY-MANNA-DEMO-LINK)
 
-[📂 Code](YOUR-TOURIST-APP-REPOSITORY-LINK) · [🌐 Live Demo](YOUR-TOURIST-APP-DEMO-LINK)
+---
 
-</td>
-</tr>
-</table>
+<div align="center">
+
+  <h3>🌍 Tourist Places Explorer – Travel Discovery Website</h3>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" />
+
+</div>
+
+A responsive travel discovery website that helps visitors explore popular destinations and find useful information before planning a trip.
+
+- Created destination pages with place images and location details.
+- Organized travel information into easy-to-explore sections.
+- Added interactive navigation to make browsing destinations straightforward.
+- Designed a responsive interface for desktop and mobile screens.
+
+📂 [Source Code](YOUR-TOURIST-APP-REPOSITORY-LINK) · 🌐 [Live Demo](YOUR-TOURIST-APP-DEMO-LINK)
+
+## Project Previews
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/projects?username=g-sathya-25&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F362896513%3Fu%3D11f92c3706865786b74b27f25a19cde2f462a74f%26v%3D4" alt="GitHub projects" />
+  <b>VIGIL v2 – Forensic Report</b><br/>
+  <img src="assets/vigil-report-preview.png" alt="VIGIL video forensics report preview" width="80%" />
+</p>
+
+<p align="center">
+  <b>Daily Manna – Bible Web Application</b><br/>
+  <img src="assets/daily-manna-preview.png" alt="Daily Manna Bible web application screenshot" width="80%" />
 </p>
 
 ## Highlights
