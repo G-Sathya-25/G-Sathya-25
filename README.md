@@ -227,7 +227,7 @@ status: Open to internships and fresher opportunities
 - Improved the browsing experience through a clean website layout.
 
 <p>
-📂 <a href="YOUR-TOURIST-APP-REPOSITORY-LINK"><b>Source Code</b></a>
+📂 <a href="[YOUR-TOURIST-APP-REPOSITORY-LINK](https://github.com/G-Sathya-25/Tourist-Places-Explorer.git)"><b>Source Code</b></a>
 &nbsp; | &nbsp;
 🌐 <a href="YOUR-TOURIST-APP-DEMO-LINK"><b>Live Demo</b></a>
 </p>
