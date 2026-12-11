@@ -15,7 +15,7 @@
   <img src="https://img.shields.io/badge/Email-Hire%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
   <a href="https://YOUR-PORTFOLIO-LINK"><img src="https://img.shields.io/badge/Portfolio-Visit-2C9CFF?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-  <a href="https://YOUR-RESUME-LINK"><img src="https://img.shields.io/badge/Resume-Download-success?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" /></a>
+  <a href="https://file:///C:/Users/golla/OneDrive/Desktop/Sathya_Resume.pdf"><img src="https://img.shields.io/badge/Resume-Download-success?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" /></a>
 </p>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=2C9CFF&center=true&vCenter=true&width=600&lines=CSE+Student+%7C+Class+of+2027;Building+full-stack+apps+with+Django;Solving+problems+with+C+%26+Python;Open+to+internships+%F0%9F%9A%80" alt="Typing animation" />
