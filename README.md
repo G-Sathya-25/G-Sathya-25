@@ -58,7 +58,7 @@ I have worked on academic and personal projects involving deepfake video detecti
 
 ```yaml
 name: Gollapalli Sathyam
-role: Computer Science Student
+role: Computer Science Engineering Student
 location: Andhra Pradesh, India
 focus:
   - Python Programming
@@ -271,7 +271,7 @@ status: Open to internships and fresher opportunities
 
 ## 🎓 Education
 
-**Computer Science – B.Sc. Computers**
+**Computer Science – B.Tech**
 
 Bapatla Engineering College
 
